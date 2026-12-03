@@ -1,16 +1,24 @@
 {
   "recentFiles": [
     {
+      "basename": "android 基础 - AIDL",
+      "path": "Android/android 基础知识/android 基础 - AIDL.md"
+    },
+    {
+      "basename": "关于项目结构的一点心得",
+      "path": "Android/android 项目开发/关于项目结构的一点心得.md"
+    },
+    {
+      "basename": "Ubuntu-24.04-安装教程",
+      "path": "工具/linux/Ubuntu-24.04-安装教程.md"
+    },
+    {
       "basename": "git - 3. 进阶用法 - git clone",
       "path": "工具/git/git - 3. 进阶用法 - git clone.md"
     },
     {
       "basename": "git - 1. 准备",
       "path": "工具/git/git - 1. 准备.md"
-    },
-    {
-      "basename": "Ubuntu-24.04-安装教程",
-      "path": "工具/linux/Ubuntu-24.04-安装教程.md"
     },
     {
       "basename": "git - 3. 进阶用法",
@@ -71,10 +79,6 @@
     {
       "basename": "git - soft、mixed、hard",
       "path": "工具/git/git - soft、mixed、hard.md"
-    },
-    {
-      "basename": "android 基础 - 跨进程通信",
-      "path": "Android/android 基础知识/android 基础 - 跨进程通信.md"
     },
     {
       "basename": "C++ 标准库 - xxxstream",
