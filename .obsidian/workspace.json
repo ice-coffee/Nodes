@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "353765587251a9ea",
+        "id": "4509724f8bf84da7",
         "type": "tabs",
         "children": [
           {
-            "id": "edaaed54e8195a9c",
+            "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Android/android 基础知识/android 基础 - AIDL.md",
+                "file": "AI/工具.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "android 基础 - AIDL"
+              "title": "工具"
             }
           }
         ]
@@ -46,7 +46,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "文件列表"
             }
           },
           {
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "extern \"C\"",
+                "query": "公钥",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -82,15 +82,15 @@
             "state": {
               "type": "recent-files",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "recent-files"
+              "icon": "clock",
+              "title": "Recent files"
             }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 274.8828125
+    "width": 341.2265625
   },
   "right": {
     "id": "376561e0ad797cac",
@@ -168,13 +168,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Android/android 基础知识/android 基础 - AIDL.md",
+                "file": "AI/用户记忆和知识库.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "大纲"
             }
           }
         ],
@@ -186,48 +186,50 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
       "templater-obsidian:Templater": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "homepage:Open homepage": false,
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "edaaed54e8195a9c",
+  "active": "ac6f9cd930957850",
   "lastOpenFiles": [
-    "工具/git/git - 4. 远程仓库鉴权与凭据管理.md",
-    "Android/android 项目开发/关于项目结构的一点心得.md",
-    "工具/linux/Ubuntu-24.04-安装教程.md",
+    "AI/工具.md",
+    "AI/用户记忆和知识库.md",
+    "备忘录/备忘录 - Java.md",
+    "AI/AI Agent 的记忆与知识库.md",
+    "AI",
+    "AI Agent 的记忆与知识库.md",
+    "备忘录/备忘录 - C++.md",
+    "备忘录/2025 - 3.md",
+    "备忘录/2025 - 1.md",
+    "备忘录/2024.md",
+    "AI/AI 资源.md",
+    "AI/agent-rag-flow.svg",
+    "AI/Agent 的用户记忆与知识库.md",
+    "AI/第三章 - 用户记忆和知识库（10分钟节点版）.md",
+    "Java/4. Java 网络/Http - Https（1）：简介.md",
+    "Java/4. Java 网络/https-encryption-guide.md",
+    "Java/4. Java 网络/Http - 网络协议.md",
+    "Android/android 基础知识/一周痛点.md",
+    "Java/4. Java 网络/Android中Socket通信之TCP与UDP传输原理.md",
+    "Java/4. Java 网络/Android之Http通信——1.初识Http协议.md",
+    "Java/4. Java 网络/Http - TCP（未完）.md",
     "工具/git/git - 3. 进阶用法 - git clone.md",
-    "工具/git/git - 1. 准备.md",
-    "工具/git/git - 3. 进阶用法.md",
-    "C++/8. C++ 标准库/C++ 标准库 - functional.md",
-    "C++/8. C++ 标准库/C++ 标准库 - filesystem.md",
-    "C++/8. C++ 标准库/C++ 标准库 - ctime.md",
-    "C++/8. C++ 标准库/C++ 标准库 - cstdlib.md",
-    "C++/8. C++ 标准库/C++ 标准库 - 概述.md",
-    "C++/0. C++ 基础/C++基础 - 1.5 从编译到运行.md",
-    "C++/0. C++ 基础/C++基础 - 1.4 C 与 C++ 的前世今生.md",
-    "C++/0. C++ 基础/C++基础 - 0.5 从编译到运行.md",
-    "C++/0. C++ 基础/C++基础 - 1. 备忘录.md",
-    "C++/0. C++ 基础/C++基础 - 1.1 资料.md",
-    "C++/0. C++ 基础/C++基础 - 1.2 学习之旅.md",
-    "C++/0. C++ 基础/C++基础 - 1.3 历史版本.md",
-    "C++/0. C++ 基础/C++基础 - 2. 数据类型.md",
-    "C++/0. C++ 基础/C++基础 - 3.1 面向对象 - 变量.md",
-    "C++/0. C++ 基础/C++基础 - 3.2 面向对象 - 类.md",
-    "C++/0. C++ 基础/C++基础 - 3.3面向对象 - 继承.md",
-    "C++/0. C++ 基础/C++基础 - 3.4 面向对象 - 多态.md",
-    "C++/0. C++ 基础/C++基础 - 4.1 指针、引用.md",
-    "C++/0. C++ 基础/C++基础 - 4.2 指针、引用 - 智能指针.md",
-    "C++/0. C++ 基础/C++基础 - 5.1 预处理.md",
+    "工具/linux/Linux 命令 - 网络命令.md",
+    "C++/5. C++ 工具/C++ 工具 - readelf.md",
+    "工具/git/git - 4. 远程仓库鉴权与凭据管理.md",
+    "Android/android 基础知识/android 基础 - AIDL.md",
+    "Android/android 性能/android 检测 - 工具 - adb（2）：top.md",
+    "C++/8. C++ 标准库/C++ 标准库 - nlohmann（缺）.md",
     "C++/8. 库",
     "C++/10. POSIX",
     "C++/9. C标准库/POSIX",

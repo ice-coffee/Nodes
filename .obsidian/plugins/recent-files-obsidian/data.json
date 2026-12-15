@@ -1,6 +1,42 @@
 {
   "recentFiles": [
     {
+      "basename": "工具",
+      "path": "AI/工具.md"
+    },
+    {
+      "basename": "Http - Https（1）：简介",
+      "path": "Java/4. Java 网络/Http - Https（1）：简介.md"
+    },
+    {
+      "basename": "Http - 网络协议",
+      "path": "Java/4. Java 网络/Http - 网络协议.md"
+    },
+    {
+      "basename": "一周痛点",
+      "path": "Android/android 基础知识/一周痛点.md"
+    },
+    {
+      "basename": "Android中Socket通信之TCP与UDP传输原理",
+      "path": "Java/4. Java 网络/Android中Socket通信之TCP与UDP传输原理.md"
+    },
+    {
+      "basename": "Android之Http通信——1.初识Http协议",
+      "path": "Java/4. Java 网络/Android之Http通信——1.初识Http协议.md"
+    },
+    {
+      "basename": "Http - TCP（未完）",
+      "path": "Java/4. Java 网络/Http - TCP（未完）.md"
+    },
+    {
+      "basename": "git - 3. 进阶用法 - git clone",
+      "path": "工具/git/git - 3. 进阶用法 - git clone.md"
+    },
+    {
+      "basename": "Linux 命令 - 网络命令",
+      "path": "工具/linux/Linux 命令 - 网络命令.md"
+    },
+    {
       "basename": "android 基础 - AIDL",
       "path": "Android/android 基础知识/android 基础 - AIDL.md"
     },
@@ -11,10 +47,6 @@
     {
       "basename": "Ubuntu-24.04-安装教程",
       "path": "工具/linux/Ubuntu-24.04-安装教程.md"
-    },
-    {
-      "basename": "git - 3. 进阶用法 - git clone",
-      "path": "工具/git/git - 3. 进阶用法 - git clone.md"
     },
     {
       "basename": "git - 1. 准备",
@@ -147,38 +179,6 @@
     {
       "basename": "C++ 工具 - objdump",
       "path": "C++/5. C++ 工具/C++ 工具 - objdump.md"
-    },
-    {
-      "basename": "docker - 1. 基础",
-      "path": "工具/Docker/docker - 1. 基础.md"
-    },
-    {
-      "basename": "docker - 2. DockerFile",
-      "path": "工具/Docker/docker - 2. DockerFile.md"
-    },
-    {
-      "basename": "3. curl",
-      "path": "C++/11. 三方库/3. curl.md"
-    },
-    {
-      "basename": "AI 资源",
-      "path": "AI/AI 资源.md"
-    },
-    {
-      "basename": "android 检测 - 工具 - adb（2）：top",
-      "path": "Android/android 性能/android 检测 - 工具 - adb（2）：top.md"
-    },
-    {
-      "basename": "android 检测 - 工具 - adb（1）：adb协议",
-      "path": "Android/android 性能/android 检测 - 工具 - adb（1）：adb协议.md"
-    },
-    {
-      "basename": "protobuf 2. protoc 命令",
-      "path": "工具/protobuf/protobuf 2. protoc 命令.md"
-    },
-    {
-      "basename": "C 标准库 - stdlib.h",
-      "path": "C++/9. C 标准库/C 标准库 - stdlib.h.md"
     }
   ],
   "omittedPaths": [],
